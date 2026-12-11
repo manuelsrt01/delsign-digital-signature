@@ -1,0 +1,23 @@
+{
+	"name": "delsign",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "DelSign - Sistem Tanda Tangan Digital & Validasi Dokumen Akademik berbasis ECDSA P-256 (Web Crypto API)",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"test:crypto": "node scripts/test-crypto.mjs",
+		"gen:seed": "node scripts/generate-seed.mjs"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-vercel": "^5.10.0",
+		"@sveltejs/kit": "^2.27.0",
+		"@sveltejs/vite-plugin-svelte": "^6.1.0",
+		"@tailwindcss/vite": "^4.1.11",
+		"svelte": "^5.38.0",
+		"tailwindcss": "^4.1.11",
+		"vite": "^7.1.0"
+	}
+}
