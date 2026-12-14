@@ -9,9 +9,11 @@
 		"build": "vite build",
 		"preview": "vite preview",
 		"test:crypto": "node scripts/test-crypto.mjs",
+		"test:e2e": "node scripts/test-e2e.mjs",
 		"gen:seed": "node scripts/generate-seed.mjs"
 	},
 	"devDependencies": {
+		"@sveltejs/adapter-auto": "^6.0.0",
 		"@sveltejs/adapter-vercel": "^5.10.0",
 		"@sveltejs/kit": "^2.27.0",
 		"@sveltejs/vite-plugin-svelte": "^6.1.0",
